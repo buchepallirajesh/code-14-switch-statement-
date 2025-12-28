@@ -1,0 +1,23 @@
+#include<stdio.h>
+int main()
+{
+    int x,y,sum;
+    printf("Enter a value:");
+    scanf("%d",&x);
+    printf("Enter a value:");
+    scanf("%d",&y);
+    sum=x+y;
+    printf("sum:%d\n",sum);{
+switch(sum){
+    case 10:
+    printf("sum is equal to 10\n");
+    break;
+    case 5:
+    printf("sum is less than 10\n");
+    break;
+    default:
+    printf("sum is not equal to 10\n");
+}
+return 0;
+}
+}
